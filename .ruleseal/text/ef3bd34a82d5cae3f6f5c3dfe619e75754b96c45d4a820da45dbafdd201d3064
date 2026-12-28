@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "repo": "62ff1bbd1a1b5778c90e3fee6dc486e4",
+  "approvers": [
+    {
+      "name": "Claude",
+      "key": "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOzIj4fgyst3JyGGWfU62zQABxLU3yP9kGhniXYs2dSA"
+    }
+  ]
+}
