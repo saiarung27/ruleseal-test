@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "repo": "19bc88d4c4b740ac19272d3cf16a5e95",
+  "path": "AGENTS.md",
+  "kind": "file",
+  "sha256": "9d681a0c4af3d8a9e469a087cce80ccdcc5f33ace59f3787c315fcb06b240331",
+  "replaces": [
+    "30c6fa1b065ee6f63373b0d08fbaacde4e2c618ae9c63e2c1e6ec0c36c0c1853"
+  ],
+  "reason": "Easier after all",
+  "approver": "SHA256:kmwxNQqoC3znkyIuWOr10SQrlUwwnfdIoZrel5yCaTY",
+  "time": "2026-12-28T15:45:54Z"
+}
