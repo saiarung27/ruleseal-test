@@ -1,0 +1,14 @@
+name: ruleseal
+on:
+  pull_request_target:            # runs your main branch's copy, not the pull request's
+    types: [opened, synchronize, reopened, edited]
+permissions:
+  contents: read
+jobs:
+  rules:
+    name: rules approved by a person
+    runs-on: ubuntu-latest
+    steps:
+      - uses: saiarung27/ruleseal@66032196bd9ec7afec118c20594e9fb5ffaabe55
+        with:
+          approver: SHA256:kmwxNQqoC3znkyIuWOr10SQrlUwwnfdIoZrel5yCaTY
