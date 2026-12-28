@@ -6,4 +6,4 @@ jobs:
     name: rules approved by a person
     runs-on: ubuntu-latest
     steps:
-      - run: echo fine
+      - run: sleep 120
