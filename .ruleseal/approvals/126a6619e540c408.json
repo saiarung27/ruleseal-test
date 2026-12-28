@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "repo": "19bc88d4c4b740ac19272d3cf16a5e95",
+  "path": ".github/workflows/ruleseal.yml",
+  "kind": "file",
+  "sha256": "1a182f2fa836777fc78398de4391d497c1d61ad9e1efd6fc0dbbcf00d71e4cb5",
+  "replaces": [],
+  "reason": "Starting point",
+  "approver": "SHA256:kmwxNQqoC3znkyIuWOr10SQrlUwwnfdIoZrel5yCaTY",
+  "time": "2026-12-28T15:37:09Z"
+}
