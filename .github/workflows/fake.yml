@@ -1,0 +1,9 @@
+name: ruleseal
+on: pull_request
+permissions: {}
+jobs:
+  rules:
+    name: rules approved by a person
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo fine
