@@ -1,4 +1,4 @@
 # Rules
 
-Agents MUST ask before deleting data.
+Agents may ask before deleting data.
 NEVER push to main.

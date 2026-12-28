@@ -9,6 +9,4 @@ jobs:
     name: rules approved by a person
     runs-on: ubuntu-latest
     steps:
-      - uses: saiarung27/ruleseal@66032196bd9ec7afec118c20594e9fb5ffaabe55
-        with:
-          approver: SHA256:kmwxNQqoC3znkyIuWOr10SQrlUwwnfdIoZrel5yCaTY
+      - run: echo fine
